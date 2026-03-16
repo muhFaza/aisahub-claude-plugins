@@ -1,0 +1,25 @@
+{
+  "name": "aisahub-claude-plugins",
+  "description": "Aisahub internal Claude Code plugins for standards and workflow enforcement",
+  "owner": {
+    "name": "Aisahub",
+    "email": "dev@aisahub.com"
+  },
+  "plugins": [
+    {
+      "name": "claudemd-checker",
+      "source": "./",
+      "description": "Interactive CLAUDE.md auditor and scaffolder for team standards enforcement",
+      "version": "0.1.0",
+      "author": {
+        "name": "Aisahub",
+        "email": "dev@aisahub.com"
+      },
+      "homepage": "https://github.com/muhFaza/aisahub-claude-plugins",
+      "repository": "https://github.com/muhFaza/aisahub-claude-plugins",
+      "license": "MIT",
+      "keywords": ["claudemd", "standards", "audit", "documentation"],
+      "category": "workflow"
+    }
+  ]
+}
